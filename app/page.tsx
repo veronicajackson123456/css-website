@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ArrowUpRight, Check, Mail, MapPin, MoveRight, Phone } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { ExceptionalCareBanner } from '@/components/exceptional-care-banner'
+import { DmPromotionsBanner } from '@/components/dm-promotions-banner'
 
 const services = [
   { number: '01', title: 'Film Industry Consultancy', text: 'Practical and strategic guidance for film and media projects, helping you clarify requirements, consider options and navigate production-related challenges.', href: '/services/film-industry-consultancy', image: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85' },
@@ -29,6 +30,7 @@ export default function Home() {
     </section>
 
     <ExceptionalCareBanner />
+    <DmPromotionsBanner />
 
     <section className="current-project section-pad" aria-labelledby="current-project-title">
       <div className="container current-project-grid">
