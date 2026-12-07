@@ -4,16 +4,18 @@ export function ExceptionalCareBanner() {
   return (
     <aside className="care-ad" aria-label="Advertisement for Exceptional Care">
       <div className="care-ad-inner">
-        <div className="care-ad-logo">
-          <img
-            src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Logo-1-1024x233-z70ZhUPUZaPJfSH4tevUxykzSEScm7.png"
-            alt="Exceptional Care Limited"
-            width="1024"
-            height="233"
-          />
+        <div className="care-ad-brand">
+          <div className="care-ad-logo">
+            <img
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Logo-1-1024x233-z70ZhUPUZaPJfSH4tevUxykzSEScm7.png"
+              alt="Exceptional Care Limited"
+              width="1024"
+              height="233"
+            />
+          </div>
+          <span className="care-ad-label">Advertisement</span>
         </div>
         <div className="care-ad-copy">
-          <span className="care-ad-label">Advertisement</span>
           <p className="care-ad-title">Exceptional Care</p>
           <p className="care-ad-description">Supporting young people with complex needs in the North West</p>
         </div>

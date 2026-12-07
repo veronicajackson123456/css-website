@@ -15,7 +15,6 @@ const principles = ['Project-Focused', 'Connected Services', 'Practical Thinking
 
 export default function Home() {
   return <main className="site-shell">
-    <ExceptionalCareBanner />
     <section className="hero">
       <SiteHeader />
       <div className="hero-image" />
@@ -28,6 +27,8 @@ export default function Home() {
       </div>
       <div className="hero-meta container"><span>London · UK</span><span>Scroll to explore <span className="scroll-line" /></span></div>
     </section>
+
+    <ExceptionalCareBanner />
 
     <section className="current-project section-pad" aria-labelledby="current-project-title">
       <div className="container current-project-grid">
