@@ -27,6 +27,13 @@
   .care-ad-description { max-width:340px; }
   .care-ad-link { padding:12px 18px; }
 }
+.vavona-ad { background:#f3f0e9; color:#262626; }
+.vavona-ad .care-ad-logo { background:#171717; padding:10px; }
+.vavona-ad .care-ad-label { color:#666158; }
+.vavona-ad .care-ad-description { color:#666158; }
+.vavona-ad .care-ad-link { background:#262626; color:#f8f6f1; }
+.vavona-ad .care-ad-link:hover { background:#4a4740; }
+.vavona-ad .care-ad-link:focus-visible { outline-color:#4a4740; }
 .dm-ad { background:#101010; color:#f6f5f1; }
 .dm-ad .care-ad-logo { background:transparent; padding:0; }
 .dm-ad .care-ad-label { color:#d8c28b; }
