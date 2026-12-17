@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { ArrowUpRight, Check, Mail, MapPin, MoveRight, Phone } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
-import { ExceptionalCareBanner } from '@/components/exceptional-care-banner'
+import { VavonaBanner } from '@/components/vavona-banner'
 import { DmPromotionsBanner } from '@/components/dm-promotions-banner'
 
 const services = [
@@ -29,7 +29,7 @@ export default function Home() {
       <div className="hero-meta container"><span>London · UK</span><span>Scroll to explore <span className="scroll-line" /></span></div>
     </section>
 
-    <ExceptionalCareBanner />
+    <VavonaBanner />
     <DmPromotionsBanner />
 
     <section className="current-project section-pad" aria-labelledby="current-project-title">
